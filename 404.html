@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | YTtoMP3</title>
+    <meta name="robots" content="noindex,follow">
+    <link rel="shortcut icon" href="https://i.ibb.co/W4YjStXM/file-519.jpg">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <style>
+        .error-container {
+            text-align: center;
+            padding: 60px 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0px 8px 8px rgba(21, 40, 88, 0.2);
+            max-width: 560px;
+            margin: 0 auto;
+        }
+        .error-code {
+            font-size: 80px;
+            font-weight: 800;
+            color: var(--header-bg);
+            margin: 0;
+            line-height: 1;
+        }
+        .error-message {
+            font-size: 20px;
+            color: var(--text-dark);
+            margin: 20px 0;
+            font-weight: 600;
+        }
+        .error-description {
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .btn-home {
+            display: inline-block;
+            background-color: var(--accent);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .btn-home:hover {
+            background-color: #1669d0;
+        }
+    </style>
+</head>
+<body>
+
+<div id="header">
+    <a href="/" data-i18n="navHome">Home</a>
+    <a href="/faq" data-i18n="navFaq">FAQ</a>
+</div>
+
+<div id="logo">
+    <a href="/" class="logo-container">
+        <img src="https://i.ibb.co/9mGcSfKm/file-507.jpg" alt="YTtoMP3 Logo">
+        <span class="logo-text">YTtoMP3</span>
+    </a>
+</div>
+
+<div id="main-content">
+    <div class="error-container">
+        <div class="error-code">404</div>
+        <div class="error-message" data-i18n="errorMsg">Oops! Page Not Found</div>
+        <p class="error-description" data-i18n="errorDesc">The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.</p>
+        <a href="/" class="btn-home" data-i18n="errorBtn">Back to Homepage</a>
+    </div>
+</div>
+
+<div id="footer">
+    <a href="/about" data-i18n="navAbout">About Us</a>
+    <a href="/contact" data-i18n="navContact">Contact</a>
+    <a href="/copyright" data-i18n="navCopyright">Copyright Claims</a>
+    <a href="/faq" data-i18n="navFaq">FAQ</a>
+    <a href="/privacy-policy" data-i18n="navPrivacy">Privacy Policy</a>
+    <a href="/terms-and-conditions" data-i18n="navTerms">ToU</a>
+</div>
+<div class="copyright"><small><span data-i18n="copyrightText">© Copyright 2026 -</span> <a href="/" title="YTtoMP3">YTtoMP3</a>. <span data-i18n="allRights">All Right Reserved.</span></small></div>
+
+
+<script>
+(function(){
+const btn=document.createElement('button');
+btn.className='theme-toggle';
+btn.setAttribute('aria-label','Toggle theme');
+const sunIcon='<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>';
+const moonIcon='<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+function apply(){
+const dark=localStorage.getItem('theme')==='dark';
+document.body.classList.toggle('dark-theme',dark);
+btn.innerHTML=dark?sunIcon:moonIcon;
+}
+btn.onclick=function(){
+localStorage.setItem('theme',document.body.classList.contains('dark-theme')?'light':'dark');
+apply();
+};
+document.body.appendChild(btn);apply();
+})();
+</script>
+
+<script src="/assets/js/i18n.js"></script>
+<script src="/assets/js/i18n-router.js"></script>
+</body>
+</html>

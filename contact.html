@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - YTtoMP3</title>
+    <meta name="description" content="Get in touch with YTtoMP3. Contact us for any questions, feedback, or assistance with our YouTube to MP3 converter.">
+    <meta name="keywords" content="yt to mp3,yt-to-mp3,youtube audio downloader,youtube mp3 converter,youtube to mp3,youtube to mp3 converter,best youtube to mp3 converter">
+    <meta name="robots" content="index,follow">
+    
+    <link rel="canonical" href="https://yt-to-mp3.com/contact">
+    <link rel="shortcut icon" href="https://i.ibb.co/W4YjStXM/file-519.jpg">
+    
+    <meta name="twitter:description" content="Get in touch with YTtoMP3. Contact us for any questions, feedback, or assistance with our YouTube to MP3 converter.">
+    <meta name="twitter:title" content="Contact Us - YTtoMP3">
+    <meta name="twitter:card" content="summary">
+    
+    <meta property="og:site_name" content="YTtoMP3 - YouTube to MP3 Converter">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yt-to-mp3.com/contact">
+    <meta property="og:title" content="Contact Us - YTtoMP3">
+    <meta property="og:description" content="Get in touch with YTtoMP3. Contact us for any questions, feedback, or assistance with our YouTube to MP3 converter.">
+    <meta property="og:image:type" content="image/jpeg">
+    
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+
+<div id="header">
+    <a href="/" data-i18n="navHome">Home</a>
+    <a href="/faq" data-i18n="navFaq">FAQ</a>
+</div>
+
+<div id="logo">
+    <a href="/" class="logo-container">
+        <img src="https://i.ibb.co/9mGcSfKm/file-507.jpg" alt="YTtoMP3 Logo">
+        <span class="logo-text">YTtoMP3</span>
+    </a>
+</div>
+
+
+<div id="main-content">
+    <div class="static-page">
+        <h1 data-i18n="contactH1">Contact Us</h1>
+        <p>Thank you for visiting YT to MP3. If you have any questions, suggestions, feedback, or need assistance with our services, please feel free to contact us. We are always happy to help and will do our best to respond as quickly as possible.</p>
+        <p>
+            <strong>Email:</strong> <a href="mailto:contact@yt-to-mp3.com">contact@yt-to-mp3.com</a><br>
+            <strong>Address:</strong><br>
+            Rajendra Nagar, Bypass Road<br>
+            Jalore 343001<br>
+            Rajasthan, India
+        </p>
+        <p>Whether you have a general inquiry, technical issue, copyright concern, or business-related question, you can reach us using the contact information above.</p>
+        <p>We aim to respond to all inquiries within 24–48 business hours.</p>
+    </div>
+</div>
+
+<div id="footer">
+    <a href="/about" data-i18n="navAbout">About Us</a>
+    <a href="/contact" data-i18n="navContact">Contact</a>
+    <a href="/copyright" data-i18n="navCopyright">Copyright Claims</a>
+    <a href="/faq" data-i18n="navFaq">FAQ</a>
+    <a href="/privacy-policy" data-i18n="navPrivacy">Privacy Policy</a>
+    <a href="/terms-and-conditions" data-i18n="navTerms">ToU</a>
+</div>
+<div class="copyright"><small><span data-i18n="copyrightText">© Copyright 2026 -</span> <a href="/" title="YTtoMP3">YTtoMP3</a>. <span data-i18n="allRights">All Right Reserved.</span></small></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/js/all.min.js"></script>
+<script src="/assets/js/i18n.js"></script>
+<script src="/assets/js/i18n-router.js"></script>
+<script src="/assets/js/script.js"></script>
+
+<script>
+(function(){
+const btn=document.createElement('button');
+btn.className='theme-toggle';
+btn.setAttribute('aria-label','Toggle theme');
+const sunIcon='<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>';
+const moonIcon='<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+function apply(){
+const dark=localStorage.getItem('theme')==='dark';
+document.body.classList.toggle('dark-theme',dark);
+btn.innerHTML=dark?sunIcon:moonIcon;
+}
+btn.onclick=function(){
+localStorage.setItem('theme',document.body.classList.contains('dark-theme')?'light':'dark');
+apply();
+};
+document.body.appendChild(btn);apply();
+})();
+</script>
+
+</body>
+</html>

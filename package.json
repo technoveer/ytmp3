@@ -1,0 +1,20 @@
+{
+  "name": "yttomp4.com",
+  "version": "1.0.0",
+  "description": "YouTube to MP3 converter — Cloudflare Pages frontend + Node/yt-dlp/ffmpeg backend",
+  "main": "index.js",
+  "scripts": {
+    "dev:backend": "cd backend && npm start",
+    "dev:frontend": "npx serve public",
+    "deploy:pages": "wrangler pages deploy ./public --project-name yttomp4-pages",
+    "deploy:backend": "cd backend && docker build -t yttomp4-backend . && docker run -d -p 3001:3001 --name yttomp4-backend --restart unless-stopped yttomp4-backend",
+    "secret:backend-url": "wrangler pages secret put BACKEND_URL --project-name yttomp4-pages"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "wrangler": "^4.102.0"
+  }
+}

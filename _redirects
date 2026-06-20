@@ -1,0 +1,26 @@
+/privacy /privacy-policy 301
+/terms /terms-and-conditions 301
+/tou /terms-and-conditions 301
+/about-us /about 301
+/contact-us /contact 301
+
+# Language prefix redirects - serve index.html for language paths
+/vi/* /vi/:splat 200
+/hi/* /hi/:splat 200
+/pt/* /pt/:splat 200
+/id/* /id/:splat 200
+/tl/* /tl/:splat 200
+/th/* /th/:splat 200
+/es/* /es/:splat 200
+/ru/* /ru/:splat 200
+/ja/* /ja/:splat 200
+/de/* /de/:splat 200
+/tr/* /tr/:splat 200
+/ar/* /ar/:splat 200
+/bn/* /bn/:splat 200
+/ms/* /ms/:splat 200
+/ur/* /ur/:splat 200
+/it/* /it/:splat 200
+/ko/* /ko/:splat 200
+/my/* /my/:splat 200
+/fr/* /fr/:splat 200
